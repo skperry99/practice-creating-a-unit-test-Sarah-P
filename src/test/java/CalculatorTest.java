@@ -3,6 +3,17 @@ import org.junit.jupiter.api.Test;
 import static org.junit.jupiter.api.Assertions.assertEquals;
 import static org.junit.jupiter.api.Assertions.assertThrows;
 
+/*Use this checklist to assess the quality of your test. Copy this checklist into your
+code as a comment and ensure that you go through it to make sure the unit test is
+of high quality.
+The test class mirrors the name of the class being tested (with Test at the
+end)
+The test method name clearly describes what is being tested
+The test can run independently and doesn’t rely on other tests
+There is at least one test for the normal (“happy path”) case
+There is at least one test for an edge case or unusual input
+The test uses appropriate assertions to verify behavior*/
+
 class CalculatorTest {
 
     @Test
